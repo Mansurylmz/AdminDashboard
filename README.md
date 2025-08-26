@@ -1,36 +1,24 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AdminDashboard
+Bu projede Next.js App Router yapısını ve TypeScript'in tür güvenliğini etkili bir şekilde kullandım. TailwindCSS ile modern ve duyarlı bir arayüz tasarladım ve Chart.js ile veri görselleştirme özelliklerini entegre ettim.
 
-## Getting Started
+# 🛠️ Kullanılan Teknolojiler
+Next.js 15.3.1 (App Router)
 
-First, run the development server:
+React 19
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+TypeScript
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+TailwindCSS 4
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Chart.js and React-Chartjs-2 (data visualization)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+JSON Server (mock API)
 
-## Learn More
+React Icons
 
-To learn more about Next.js, take a look at the following resources:
+React Toastify (notification system)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+# Ekran Kaydı
+Projenin nasıl göründüğüne dair bir fikir edinmek için aşağıdaki gif'e göz atabilirsiniz
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+![admin-ezgif com-video-to-gif-converter](https://github.com/user-attachments/assets/368c8846-ca6d-44ea-bbb3-63be8a99368a)
